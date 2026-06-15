@@ -54,47 +54,91 @@ class VamshiNarayanaBabu:
     ]
 ```
 
-## Featured Projects
+## Projects
 
-### 🦾 Path Planning for Maze Solving with MyCobot Pro 600
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Clozyt Recommendation Algorithm</h3>
+      <p>
+        <code>Python</code> <code>Feature Engineering</code> <code>Ranking</code> <code>Similarity</code> <code>ML</code>
+      </p>
+      <p>
+        Built a content-based recommendation system using feature engineering, similarity scoring, and ranked retrieval for personalized product discovery.
+      </p>
+      <p>
+        <a href="https://github.com/vamshin24/Clozyt-Recommendation-Algo">View Project</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+  <h3>JobCity – Full-Stack Job Portal</h3>
+  <p>
+    <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>REST APIs</code>
+  </p>
+  <p>
+    Developed a full-stack job portal enabling users to search, apply, and manage job listings through an intuitive web interface. Built backend APIs, database integrations, and authentication workflows to support end-to-end job application management.
+  </p>
+  <p>
+    <a href="https://github.com/vamshin24/JobCity">View Project</a>
+  </p>
+</td>
+  </tr>
+  
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Path Planning for Maze Solving with MyCobot Pro 600</h3>
+      <p>
+        <code>OpenCV</code> <code>IK</code> <code>Digital Twin</code> <code>TCP</code> <code>MyCobot</code>
+      </p>
+      <p>
+        Built a vision-to-motion pipeline that extracts maze solutions from images, generates waypoints, computes inverse kinematics, validates trajectories in simulation, and executes them on a 6-DOF robotic arm.
+      </p>
+      <p>
+        <a href="https://github.com/vamshin24/Path-planning-for-Maze-Solving-with-MyCobot-Pro-600-Robot-6DOF-Arm">View Project</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>UAV Autonomous Landing using Color-Based Navigation</h3>
+      <p>
+        <code>MATLAB</code> <code>Simulink</code> <code>Stateflow</code> <code>Computer Vision</code> <code>Control</code>
+      </p>
+      <p>
+        Developed a vision-based UAV path-following and precision landing system using onboard image processing, state-based logic, and real-time flight control.
+      </p>
+      <p>
+        <a href="https://github.com/vamshin24/UAV-Autonomous-Landing-Color-Based-Navigation">View Project</a>
+      </p>
+    </td>
+  </tr>
 
-Built a complete perception-to-motion pipeline that extracts maze solutions from images, generates robot waypoints, computes inverse kinematics, validates trajectories in a digital twin, and executes them on a 6-DOF robotic arm.
+  <tr>
+    <td width="50%" valign="top">
+      <h3>TurtleBot3 SLAM & Navigation</h3>
+      <p>
+        <code>ROS 2</code> <code>Gazebo</code> <code>Cartographer</code> <code>Python</code> <code>GUI</code>
+      </p>
+      <p>
+        Implemented SLAM and autonomous navigation for TurtleBot3 using ROS 2, Gazebo, and Cartographer, with a Python GUI for teleoperation and control.
+      </p>
+      <p>
+        <a href="https://github.com/vamshin24/Turtlebot3-SLAM-PathPlanning-and-Object-Following">View Project</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Bioinspired Grasshopper Jumping Mechanism</h3>
+      <p>
+        <code>MuJoCo</code> <code>System Identification</code> <code>SG90</code> <code>CAD</code> <code>Robotics</code>
+      </p>
+      <p>
+        Designed and simulated a foldable grasshopper-inspired locomotion mechanism with parameter sweeps, hardware characterization, and sim-to-real analysis.
+      </p>
+      <p>
+        <a href="https://github.com/vamshin24/bioinspired_grasshopper_jumping_mechanism">View Project</a>
+      </p>
+    </td>
+  </tr>
 
-🔗 https://github.com/vamshin24/Path-planning-for-Maze-Solving-with-MyCobot-Pro-600-Robot-6DOF-Arm
-
----
-
-### 🚁 UAV Autonomous Landing using Color-Based Navigation
-
-Vision-based UAV navigation and precision landing using onboard image processing, Stateflow logic, and autonomous flight control.
-
-🔗 https://github.com/vamshin24/UAV-Autonomous-Landing-Color-Based-Navigation
-
----
-
-### 🤖 TurtleBot3 SLAM & Navigation
-
-Implemented SLAM using ROS 2, Gazebo, and Cartographer, and developed a Python GUI for teleoperation and navigation.
-
-🔗 https://github.com/vamshin24/Turtlebot3-SLAM-PathPlanning-and-Object-Following
-
----
-
-### 🦗 Bioinspired Grasshopper Jumping Mechanism
-
-Designed and simulated a foldable grasshopper-inspired locomotion mechanism using MuJoCo, parameter optimization, and physical prototyping.
-
-🔗 https://github.com/vamshin24/bioinspired_grasshopper_jumping_mechanism
-
----
-
-### 🛍️ Clozyt Recommendation Algorithm
-
-Built a content-based recommendation system using feature engineering, similarity scoring, and ranking algorithms for personalized recommendations.
-
-🔗 https://github.com/vamshin24/Clozyt-Recommendation-Algo
-
----
+</table>
 
 ## Technical Skills
 ### Programming
